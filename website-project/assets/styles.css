@@ -1,0 +1,141 @@
+.top-header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 10px 15px;
+    background: #1D90F3;
+    box-shadow: 5px 5px 10px 1px rgba(0, 0, 0, 0.5);
+    border:3px dashed #F94115;
+    border-radius: 10px;
+    background-image: url(img/X-Men%20Letters.png);
+    background-repeat: no-repeat;
+    background-size: 150px;
+    background-position: top left;
+    background-attachment:scroll;
+}
+
+.navbar{
+    list-style-type: none;
+    padding:0;
+    margin:0;
+    display: flex;
+    gap: 20px;
+    text-transform: capitalize;
+    font-weight: 400;
+}
+
+.nav-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 50px;
+    border: 3px solid #F94115;
+    background-color:#FFC90E;
+}
+
+.bottom-footer{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 150px;
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: 400;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    background-color:#FFC90E
+}
+
+.font-xmen{
+    font-family: 'Oswald', sans-serif;
+    font-style: oblique;
+}
+
+body{
+    background: #5d5d5d;
+    padding: 20px;
+    display:flexbox;
+    border-image: url(img/X-Men%20Logo.png);
+    border-image-width: 20px;
+}
+
+h1{
+    font-family: 'Oswald', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    text-shadow: 0 0 5px #F94115;
+}
+
+.aboutpic-float{
+    float: left;
+    margin-right: 15px;
+    margin-bottom: 15px;
+    width: 150px;
+    height: auto;
+}
+
+.about-container p{
+    line-height: 1.5;
+}
+   
+h2{
+    color: #1D90F3;
+    font-family: 'Oswald', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 0 0 5px #F94115;
+}
+
+.ability-title{
+    display: inline-block;
+    font-weight: bold;
+    color: black; 
+    letter-spacing: 1px;
+    transition:
+        tranform 0.25s ease-out,
+        letter-spacing 0.25s ease-out,
+        color 0.25s ease-out;
+    cursor: pointer;
+}
+
+.ability-title:hover{
+    transform: scale(1.05);
+    letter-spacing: 10px; 
+    color: #F94115; 
+    text-shadow: 0 0 5px black;
+}
+
+.btn{
+    display: inline-block;
+    background: #1D90F3;
+    padding:20px;
+    text-decoration: none;
+    font-family: #FFC90E;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+@keyframes foo{
+    0%{
+        background: #FFC90E;
+        transform: scale(1,1) rotateY(0deg);
+    }
+    100%{
+        background: #F94115;
+        transform: scale(1.1,1.1) rotateY(360deg);
+    }
+}
+
+.btn:hover{
+    animation: foo 2s ease-in 1;
+    transform:scale(1.1, 1.1); 
+    background: #F94115;
+    box-shadow: 10px 5px 5px 1px #1D90F3;
+}
